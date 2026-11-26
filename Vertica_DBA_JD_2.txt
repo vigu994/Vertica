@@ -1,0 +1,22 @@
+We're Hiring! | Vertica DBA | Hyderabad
+
+We are looking for a passionate Vertica DBA to join our team in Hyderabad.
+
+Position: Vertica Database Administrator
+Experience: 2 to 5 Years
+Location: Hyderabad
+Employment: Full-time
+
+What you'll do:
+- Install, configure & administer Vertica clusters
+- Perform backup/recovery, upgrades, and performance tuning
+- Handle production support, incident management & query optimization
+- Work with Hadoop / Big Data ecosystem teams
+
+Skills Required
+- Hands-on with Vertica Administration
+- Good knowledge of Linux, SQL, Performance Tuning
+- Experience with MC (Management Console), vsql, Monitoring tools
+- Added advantage: Hadoop, Shell Scripting
+
+If you are interested or know someone who is looking, please share your resume or DM me.

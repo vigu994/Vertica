@@ -1,0 +1,14 @@
+Job Description
+Job Responsibilities:
+
+Design, develop and support multiple data projects in traditional relational databases such as Oracle, MSSQL, and PostgreSQL as well as non-traditional databases such as Vertica and MongoDB
+
+Analyse business requirements, design, and implement required data model and ETL processes
+
+Participate in data architecture and engineering decision making/planning
+
+Create an enterprise-level data inventory regardless of source, format, structure
+
+Connect and integrate individual datasets for better analysis and transparency between the data
+
+Translate complex technical subjects into terms that can be understood by both technical and non- technical audiences
