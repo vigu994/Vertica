@@ -1,0 +1,26 @@
+To: Dheeraj.p@systechcorp.in
+Subject: Inquiry: Vertica Database Administrator Role (Thane) – Vignesh P P (5+ Yrs Exp)
+
+Hi Dheeraj,
+
+   I came across your LinkedIn post regarding the Vertica Database Administrator opening in Thane. Although the post is from a few months ago, I wanted to reach out and check if this position is still open or if you have similar Vertica DBA requirements.
+
+I have 5+ years of dedicated Vertica DBA experience working across Rocket Software, OpenText, and Micro Focus. My hands-on background directly aligns with your requirements, 'including:
+	
+   • Cluster & Node Management: Managing, monitoring, patching, and maintaining 99.9% uptime across production Vertica clusters, including HA/DR replication and failover readiness.
+   • Performance & Projection Tuning: Optimizing physical projections, resource pools, and heavy load queries (cutting memory consumption from 180+ GB down to ~2 GB).
+   • Administration & Automation: Managing users, roles, privileges, routine housekeeping/purging, and automating health checks via Linux Shell scripts and Python.
+	As requested in your post, here are my details:
+   • Total Experience: 5+ Years (Since Sep 2021)
+   • Vertica DBA Experience: 5+ Years
+   • Current Location: Bengaluru (Open to relocate to Thane)
+   • Current CTC: 11 LPA
+   • Expected CTC: 18 LPA
+   • Notice Period: 60 days
+		
+I have attached my updated resume for your review. Please let me know if the role is still active—I would welcome the opportunity to discuss my profile further.
+	
+Best regards,
+Vignesh P P
++91 9538661036
+ppvignesh.2704@gmail.com
