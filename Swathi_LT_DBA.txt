@@ -1,0 +1,20 @@
+To: swathi@elementtechnologies.com
+Subject: Inquiry: Vertica DB & Data Mart Administrator Role (Vignesh P P - 5+ Yrs Exp)
+
+Hi Swathi,
+
+	I came across your LinkedIn post regarding the Vertica DB & Vertica Data Mart Administrator opening. Since the post is from a few months ago, I wanted to check if this position is still active or if your team has similar openings.
+	
+	I have 5+ years of hands-on experience as a Vertica Database Administrator (currently at Rocket Software). My background aligns closely with your requirements, including:
+	
+		• Cluster & Data Mart Management: Installing, configuring, patching, and maintaining 99.9% uptime across 	 production environments.
+		• Performance & Query Tuning: Optimizing heavy queries and load jobs (reducing memory footprints by up to 90%+) and tuning projections.
+		• Automation & Scripting: Strong proficiency in Unix/Linux Shell scripting, SQL, and Python for daily health checks, DR replication, and user/access provisioning.
+		
+	I am currently based in Bengaluru and am open to relocation. I have attached my updated resume for your review, and I would welcome the opportunity to discuss how my experience can support your team.
+
+Best regards,
+Vignesh P P
++91 9538661036
+ppvignesh.2704@gmail.com
+https://www.linkedin.com/in/vignesh-pp-b53381166/
